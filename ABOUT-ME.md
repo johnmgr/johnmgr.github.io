@@ -1,6 +1,6 @@
 layout: page
 title: About
-permalink: /https://johnmgr.github.io/about
+permalink: /https://johnmgr.github.io
 
 # About This Site
 
